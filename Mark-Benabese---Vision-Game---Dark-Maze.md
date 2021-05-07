@@ -11,3 +11,5 @@ Screenshots of level design:
 - https://ibb.co/FVBLG37
 
 - https://ibb.co/Qd25Lks
+
+Itch.io link = https://kuroakela.itch.io/dark-maze
