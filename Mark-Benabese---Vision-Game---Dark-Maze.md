@@ -8,5 +8,6 @@ Play test feedback:
 - Make the maze slightly darker, so the torch effect becomes more useful.
 
 Screenshots of level design:
-https://ibb.co/FVBLG37
-https://ibb.co/Qd25Lks
+- https://ibb.co/FVBLG37
+
+- https://ibb.co/Qd25Lks
